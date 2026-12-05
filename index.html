@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bookly</title>
 <style>
-:root{--bg:#F5F5F7;--card:#fff;--ink:#1D1D1F;--mute:#6E6E73;--line:rgba(0,0,0,.08);--fill:rgba(118,118,128,.12);--blue:#0071E3;--glass:rgba(245,245,247,.78);--star:#1D1D1F;--sh:0 1px 2px rgba(0,0,0,.06),0 8px 18px rgba(0,0,0,.1);--slab:linear-gradient(150deg,rgba(255,255,255,.95),rgba(255,255,255,.55));--edge:rgba(255,255,255,.9);--sh2:0 2px 4px rgba(0,0,0,.08),0 16px 24px -10px rgba(0,0,0,.32);--thick:inset 0 1px 0 #fff,inset 0 -5px 0 rgba(0,0,0,.08);--blob1:#cfe6ff;--blob2:#ffd9e6;
+:root{--bg:#F5F5F7;--card:#fff;--ink:#1D1D1F;--mute:#6E6E73;--line:rgba(0,0,0,.08);--fill:rgba(118,118,128,.12);--blue:#0071E3;--glass:rgba(245,245,247,.78);--star:#1D1D1F;--sh:0 1px 2px rgba(0,0,0,.06),0 8px 18px rgba(0,0,0,.1);--slab:linear-gradient(150deg,rgba(255,255,255,.95),rgba(255,255,255,.55));--edge:rgba(255,255,255,.9);--sh2:0 2px 4px rgba(0,0,0,.08),0 16px 24px -10px rgba(0,0,0,.32);--thick:inset 0 1px 0 #fff,inset 0 -5px 0 rgba(0,0,0,.08);
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mute:#98989D;--line:rgba(255,255,255,.1);--fill:rgba(118,118,128,.24);--blue:#2997FF;--glass:rgba(0,0,0,.72);--sh:0 1px 2px #000,0 8px 18px rgba(0,0,0,.6);--slab:linear-gradient(150deg,rgba(255,255,255,.18),rgba(255,255,255,.05));--edge:rgba(255,255,255,.22);--sh2:0 18px 28px -10px #000;--thick:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -5px 0 rgba(0,0,0,.4);--blob1:#0b2a4d;--blob2:#3a1230}}
-:root[data-theme="dark"]{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mute:#98989D;--line:rgba(255,255,255,.1);--fill:rgba(118,118,128,.24);--blue:#2997FF;--glass:rgba(0,0,0,.72);--sh:0 1px 2px #000,0 8px 18px rgba(0,0,0,.6);--slab:linear-gradient(150deg,rgba(255,255,255,.18),rgba(255,255,255,.05));--edge:rgba(255,255,255,.22);--sh2:0 18px 28px -10px #000;--thick:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -5px 0 rgba(0,0,0,.4);--blob1:#0b2a4d;--blob2:#3a1230}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mute:#98989D;--line:rgba(255,255,255,.1);--fill:rgba(118,118,128,.24);--blue:#2997FF;--glass:rgba(0,0,0,.72);--sh:0 1px 2px #000,0 8px 18px rgba(0,0,0,.6);--slab:linear-gradient(150deg,rgba(255,255,255,.18),rgba(255,255,255,.05));--edge:rgba(255,255,255,.22);--sh2:0 18px 28px -10px #000;--thick:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -5px 0 rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#000;--card:#1C1C1E;--ink:#F5F5F7;--mute:#98989D;--line:rgba(255,255,255,.1);--fill:rgba(118,118,128,.24);--blue:#2997FF;--glass:rgba(0,0,0,.72);--sh:0 1px 2px #000,0 8px 18px rgba(0,0,0,.6);--slab:linear-gradient(150deg,rgba(255,255,255,.18),rgba(255,255,255,.05));--edge:rgba(255,255,255,.22);--sh2:0 18px 28px -10px #000;--thick:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -5px 0 rgba(0,0,0,.4)}
 *{box-sizing:border-box;margin:0}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{background:radial-gradient(60% 40% at 0% 0%,var(--blob1),transparent 70%),radial-gradient(50% 40% at 100% 10%,var(--blob2),transparent 70%),var(--bg);background-attachment:fixed;color:var(--ink);font:400 17px/1.3 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Inter,Arial,sans-serif;letter-spacing:-.022em;max-width:1120px;margin:0 auto;padding-bottom:110px;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.3 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Inter,Arial,sans-serif;letter-spacing:-.022em;max-width:1120px;margin:0 auto;padding-bottom:110px;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);z-index:10}
 button{font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer;border:0;background:none}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:10px}
@@ -77,6 +77,14 @@ body.tab nav{display:flex}
 .sheet button.primary,.sheet button.ghost{text-align:center;border:0;margin-top:10px;padding:12px}
 .sheet button.primary{color:#fff}
 .sheet button[aria-pressed=true]{color:var(--blue);font-weight:600}
+#gate{display:none}
+body.gate{padding-bottom:0}
+body.gate>*:not(#gate):not(#toast):not(script){display:none!important}
+body.gate #gate{display:block;max-width:420px;margin:0 auto;padding:12vh 24px 40px}
+.f{display:block;margin:14px 0 0;font-size:14px;color:var(--mute)}
+.f input,.f select{display:block;width:100%;margin-top:6px;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+.danger{color:#D70015;background:var(--fill);font-weight:600;border-radius:99px;padding:12px}
+.sheet button.danger{text-align:center;border:0;margin-top:10px;color:#D70015}
 .qrbox{background:#fff;color:#1D1D1F;border-radius:20px;padding:22px;max-width:320px;margin:18px auto;text-align:center;border:1px solid var(--line)}
 .qrbox canvas{width:100%;height:auto;image-rendering:pixelated;display:block;margin:10px 0}
 .pv{max-width:720px;margin:0 auto;padding-bottom:130px}
@@ -120,7 +128,8 @@ body.tab nav{display:flex}
 @media (prefers-reduced-motion:no-preference){.car{scroll-behavior:smooth}}
 </style>
 </head>
-<body>
+<body class="gate">
+<main id="gate"><h1>Bookly</h1><p class="sub">Loading…</p></main>
 <div class="top">
   <button class="locbtn" id="locBtn"><svg viewBox="0 0 24 24" style="width:16px;height:16px"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span id="city">Kochi</span></button>
   <h1>Book anything,<br>nearby.</h1>
@@ -2469,6 +2478,7 @@ const ADS=[
  {id:"a2",k:"Ad",n:"SecureLife Insurance",t:"Health cover from ₹12 a day",b:"View",i:"office",bg:"#F1EBDD",fg:"#8A6D1F"}
 ];
 const BANNERS=[["#E3F1FB","#0A4F85","Booking, simplified","Pick a time. Skip the queue."],["#FBE6EE","#8E1F4B","Salon week","Booking fee from ₹49."],["#E5F3E6","#1F5F24","Care close to home","Clinics open today near you."]];
+const CITIES=["Thiruvananthapuram","Kollam","Pathanamthitta","Alappuzha","Kottayam","Idukki","Kochi","Thrissur","Palakkad","Malappuram","Kozhikode","Wayanad","Kannur","Kasaragod"];
 let cat="All",q="",sort="dist",city="Kochi";
 const $=s=>document.querySelector(s),esc=s=>s.replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
 function slot(m){const d=new Date(Date.now()+m*6e4);d.setMinutes(Math.ceil(d.getMinutes()/15)*15,0,0);
@@ -2500,8 +2510,8 @@ document.querySelectorAll("nav [data-soon]").forEach(b=>b.onclick=()=>toast(b.da
 $("#car").onscroll=()=>{const c=$("#car"),i=Math.round(c.scrollLeft/(c.scrollWidth/BANNERS.length));
  document.querySelectorAll("#dots i").forEach((d,k)=>d.classList.toggle("on",k===i))};
 const sh=$("#sheet");
-$("#locBtn").onclick=()=>{sh.firstElementChild.innerHTML="<h3>Choose your city</h3>"+["Kochi","Thiruvananthapuram","Kozhikode","Thrissur","Kannur"].map(c=>`<button data-city="${c}">${c}</button>`).join("");sh.classList.add("open")};
-sh.onclick=e=>{const b=e.target.closest("[data-city]");if(b){city=b.dataset.city;$("#city").textContent=city;render()}if(b||(e.target===sh&&!paying))sh.classList.remove("open");sheetAct(e)};
+$("#locBtn").onclick=()=>{sh.firstElementChild.innerHTML="<h3>Choose your city</h3>"+CITIES.map(c=>`<button data-city="${c}">${c}</button>`).join("");sh.classList.add("open")};
+sh.onclick=e=>{const b=e.target.closest("[data-city]");if(b){city=b.dataset.city;$("#city").textContent=city;render();saveCity()}if(b||(e.target===sh&&!paying))sh.classList.remove("open");sheetAct(e)};
 const SV={Clinics:[["Consultation",30,400],["Follow-up visit",15,250],["Health check-up",45,1200]],Salons:[["Haircut",45,350],["Facial",60,900],["Bridal consult",90,1500]],Dentists:[["Check-up & cleaning",30,500],["Filling",45,1200],["Braces consult",30,300]],Offices:[["Affidavit",30,200],["Attestation",20,150],["Legal consult",30,500]],Fitness:[["Trial session",60,0],["Personal training",60,600],["Monthly pass",30,1800]],Repairs:[["Diagnosis",20,0],["Screen replacement",60,2500],["Battery replacement",45,1200]]};
 const RV=[["Anjali M.",5,"Easy to book, and no waiting when I arrived."],["Rahul K.",4,"Friendly staff and on time."],["Sneha P.",5,"Clean place. I will book again."]];
 const money=n=>n?"₹"+n.toLocaleString("en-IN"):"Free";
@@ -2509,8 +2519,8 @@ const tl=m=>new Date(2000,0,1,0,m).toLocaleTimeString("en-IN",{hour:"numeric",mi
 const dayOf=o=>{const d=new Date();d.setDate(d.getDate()+o);return d};
 const dl=d=>d.toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"});
 let S={},paying=null,tab="up";const V=$("#view");
-const KEY="bookly-bk";
-let BK=[];try{BK=JSON.parse(localStorage.getItem(KEY)||"[]").filter(b=>b&&b.ref&&b.start)}catch(e){BK=[]}
+let KEY="bookly-bk",BK=[];
+function loadBK(id){KEY="bookly-bk-"+id;try{BK=JSON.parse(localStorage.getItem(KEY)||"[]").filter(b=>b&&b.ref&&b.start)}catch(e){BK=[]}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(BK))}catch(e){}};
 const tm=d=>new Date(d).toLocaleTimeString("en-IN",{hour:"numeric",minute:"2-digit"});
 const startOf=(day,min)=>{const d=dayOf(day);d.setHours(0,min,0,0);return+d};
@@ -2519,6 +2529,7 @@ const clock=ms=>{const t=Math.max(0,Math.ceil(ms/1000));return String(Math.floor
 const closeSheet=()=>{sh.classList.remove("open");paying=null};
 function go(h){location.hash=h}
 function route(){
+ if(document.body.classList.contains("gate"))return;
  const h=location.hash.slice(1),short=P.find(x=>x.h===h.replace(/^\//,""));
  if(short){history.replaceState(null,"","#provider-"+short.id);return route()}
  const m=h.match(/^(provider|book|done|qr)-(p\d)$/),p=m&&P.find(x=>x.id===m[2]),bk=h==="bookings",me=h==="profile";
@@ -2568,6 +2579,7 @@ function finishPay(){const x=paying;if(!x)return;const now=Date.now();
 function sheetAct(e){const t=e.target.closest("button");if(!t||t.disabled)return;const d=t.dataset;
  if(d.method&&paying){paying.method=d.method;return drawPay()}
  if(d.s==="close")return closeSheet();
+ if(d.s==="del")return deleteAccount(t);
  if(d.s==="fail"){closeSheet();return toast("Payment failed. You were not charged and nothing was booked.")}
  if(d.s==="ok"&&paying){const x=paying;drawPay(true);setTimeout(()=>{if(paying===x)finishPay()},900)}
  if(d.cancel){const b=BK.find(k=>k.ref===d.cancel);closeSheet();
@@ -2635,26 +2647,58 @@ V.onclick=e=>{const t=e.target.closest("button");if(!t)return;const p=P.find(x=>
 /* Google sign-in (publishable key only; row-level security protects data) */
 const db=window.supabase?supabase.createClient("https://zmqrlakxxwtfyoqbjwqt.supabase.co","sb_publishable_SOaUFMTBawNjDVWtg68irg_PiR45q28",{auth:{flowType:"pkce"}}):null;
 const params=new URLSearchParams(location.search);
-let authErr=params.get("error_description")||"";
-async function showMe(){
- const draw=h=>{if(location.hash==="#profile")V.innerHTML=`<div class="pv"><div class="pin"><h1 class="pt">Profile</h1>${h}</div></div>`};
- if(!db)return draw('<p class="sub">Sign-in could not load. Check your internet connection and reload.</p>');
- draw('<p class="sub">Loading…</p>');
+let authErr=params.get("error_description")||"",user=null,prof=null,editing=false,geo=null;
+const G=$("#gate");
+function gate(h){document.body.classList.add("gate");G.innerHTML="<h1>Bookly</h1>"+h}
+function signInScreen(){gate(`${authErr?`<p class="sub">${esc(authErr)}</p>`:""}<p class="sub" style="margin:0 0 20px">Sign up or log in to book services near you.</p><button class="primary wide" id="gIn">Continue with Google</button>`)}
+function fields(name,c){return`<label class="f">Name<input id="fName" maxlength="80" autocomplete="name" value="${esc(name)}"></label>
+<label class="f">Your city<select id="fCity"><option value="">Choose a city</option>${CITIES.map(x=>`<option ${x===c?"selected":""}>${x}</option>`).join("")}</select></label>
+<button class="ghost" style="margin-top:12px" id="geoBtn">Share exact location (optional)</button><p class="fine2" id="geoMsg">${geo?"Exact location added.":""}</p>`}
+function onboard(){geo=null;gate(`<p class="sub">Finish signing up</p>${fields(prof.full_name||user.user_metadata.full_name||"","")}
+<button class="primary wide" style="margin-top:20px" id="saveBtn">Create my account</button><button class="ghost wide" style="margin-top:10px" id="gOut">Use another account</button>`)}
+function enter(){document.body.classList.remove("gate");G.innerHTML="";city=prof.city;$("#city").textContent=city;render();route()}
+async function start(){
+ if(!db)return gate('<p class="sub">Could not load sign-in. Check your internet and reload.</p>');
+ if(location.protocol==="file:")return gate('<p class="sub">Open Bookly from a web address or localhost to sign in.</p>');
  try{const{data:{session},error}=await db.auth.getSession();if(error)throw error;
-  if(!session)return draw(`${authErr?`<p class="sub">${esc(authErr)}</p>`:""}<p class="sub" style="margin-bottom:16px">Sign in to your Bookly account.</p><button class="primary wide" id="gIn">Continue with Google</button>`);
-  const r=await db.from("profiles").select("full_name").single();
-  const name=(r.data&&r.data.full_name)||session.user.user_metadata.full_name||"";
-  draw(`<div class="card2"><div class="kv"><span>Name</span><span>${esc(name)}</span></div><div class="kv"><span>Email</span><span>${esc(session.user.email||"")}</span></div></div>
-${r.error?`<p class="fine2">Signed in, but the profile could not be read: ${esc(r.error.message)}</p>`:""}<button class="ghost wide" style="margin-top:16px" id="gOut">Sign out</button>`)
- }catch(e){draw(`<p class="sub">${esc(e.message||"Sign-in failed")}</p>`)}}
-V.addEventListener("click",async e=>{
- if(e.target.closest("#gIn")){if(location.protocol==="file:")return toast("Google sign-in needs localhost or a web address");
+  if(params.has("code")||authErr){let h="";try{h=sessionStorage.getItem("bookly-hash")||""}catch(e){}history.replaceState(null,"",location.pathname+h)}
+  if(!session)return signInScreen();
+  user=session.user;
+  const r=await db.from("profiles").select("full_name,city,lat,lng").single();if(r.error)throw r.error;
+  prof=r.data;loadBK(user.id);prof.city?enter():onboard()
+ }catch(e){gate(`<p class="sub">Something went wrong: ${esc(e.message||String(e))}</p><button class="primary wide" style="margin-top:20px" id="retry">Try again</button><button class="ghost wide" style="margin-top:10px" id="gOut">Sign out</button>`)}}
+function showMe(){if(!prof)return;
+ V.innerHTML=`<div class="pv"><div class="pin"><h1 class="pt">${editing?"Edit profile":"Profile"}</h1>${editing?`${fields(prof.full_name||"",prof.city)}
+<button class="primary wide" style="margin-top:20px" id="saveBtn">Save changes</button><button class="ghost wide" style="margin-top:10px" id="cancelEdit">Cancel</button>`:`<div class="card2"><div class="kv"><span>Name</span><span>${esc(prof.full_name||"")}</span></div><div class="kv"><span>Email</span><span>${esc(user.email||"")}</span></div><div class="kv"><span>City</span><span>${esc(prof.city)}</span></div><div class="kv"><span>Exact location</span><span>${prof.lat!=null?"Saved":"Not shared"}</span></div></div>
+<button class="primary wide" style="margin-top:20px" id="editBtn">Edit profile</button>${prof.lat!=null?'<button class="ghost wide" style="margin-top:10px" id="geoDel">Remove exact location</button>':""}
+<button class="ghost wide" style="margin-top:10px" id="gOut">Sign out</button><button class="danger wide" style="margin-top:28px" id="delBtn">Delete profile</button>`}</div></div>`}
+async function update(v){const r=await db.from("profiles").update(v).eq("id",user.id).select("full_name,city,lat,lng").single();
+ if(r.error){toast("Could not save: "+r.error.message);return false}prof=r.data;return true}
+async function saveCity(){if(prof&&await update({city})&&location.hash==="#profile")showMe()}
+async function save_(btn){const name=$("#fName").value.trim(),c=$("#fCity").value;
+ if(!name)return toast("Enter your name");if(!c)return toast("Choose your city");
+ const v={full_name:name,city:c};if(geo)Object.assign(v,geo);else if(prof.city&&c!==prof.city)Object.assign(v,{lat:null,lng:null});
+ btn.disabled=true;const first=!prof.city;if(!await update(v)){btn.disabled=false;return}
+ editing=false;geo=null;city=prof.city;$("#city").textContent=city;render();first?enter():(showMe(),toast("Profile saved"))}
+function askDelete(){sh.firstElementChild.innerHTML='<h3>Delete your profile?</h3><p class="fine2">This permanently deletes your account and profile, and the demo bookings on this device. It cannot be undone.</p><button class="danger wide" data-s="del">Delete permanently</button><button class="ghost wide" data-s="close">Keep my account</button>';sh.classList.add("open")}
+async function deleteAccount(btn){btn.disabled=true;const{error}=await db.rpc("delete_my_account");
+ if(error){closeSheet();return toast("Could not delete: "+error.message)}
+ try{localStorage.removeItem(KEY)}catch(e){}await signOut();toast("Your profile was deleted")}
+async function signOut(){await db.auth.signOut({scope:"local"});closeSheet();user=prof=null;BK=[];S={};editing=false;authErr="";V.innerHTML="";history.replaceState(null,"",location.pathname);signInScreen()}
+document.addEventListener("click",async e=>{const t=e.target.closest("button");if(!t)return;
+ if(t.id==="gIn"){try{sessionStorage.setItem("bookly-hash",location.hash)}catch(x){}
   const{error}=await db.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}});if(error)toast(error.message)}
- if(e.target.closest("#gOut")){await db.auth.signOut();showMe()}});
-renderChips();renderCar();render();
-if(params.has("code")||authErr){
- (db?db.auth.getSession():Promise.resolve({})).then(r=>{if(r.error)authErr=r.error.message}).finally(()=>{history.replaceState(null,"",location.pathname+"#profile");route()})
-}else route();
+ if(t.id==="gOut")signOut();
+ if(t.id==="retry")start();
+ if(t.id==="geoBtn"){const m=$("#geoMsg");if(!navigator.geolocation)return m.textContent="Location is not available. Your city is enough.";
+  m.textContent="Getting your location…";navigator.geolocation.getCurrentPosition(p=>{geo={lat:p.coords.latitude,lng:p.coords.longitude};m.textContent="Exact location added. Choose your city too, then save."},()=>m.textContent="Location not shared. Your city is enough.",{timeout:10000})}
+ if(t.id==="saveBtn")save_(t);
+ if(t.id==="editBtn"){editing=true;geo=null;showMe()}
+ if(t.id==="cancelEdit"){editing=false;showMe()}
+ if(t.id==="geoDel"&&await update({lat:null,lng:null}))showMe();
+ if(t.id==="delBtn")askDelete()});
+addEventListener("hashchange",()=>{if(location.hash!=="#profile")editing=false});
+renderChips();renderCar();render();start();
 </script>
 </body>
 </html>
